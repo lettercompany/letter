@@ -4,8 +4,8 @@ Letter utiliza su propio formato de archivo: .letter, pensado para integrarse de
 
 Instalación
 - Descarga la última versión desde la sección Releases.
-- Ejecuta Letter en tu PC.
-- Abre o crea archivos .letter directamente desde el explorador.
+- Descomprime y ejecuta Letter en tu PC.
+- Abre o crea archivos .letter y exportalos a PDF.
 
 Características principales
 Herramientas de formato esenciales:
