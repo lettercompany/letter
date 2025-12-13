@@ -1,2 +1,2 @@
 # letter
-Letter is a opensource writter free and more easy than Microsoft Word
+Letter is a free program that offers a way to replace LibreOffice or Word, creating a new, more secure and efficient format.
